@@ -1,0 +1,276 @@
+generator client {
+  provider = "prisma-client-js"
+}
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Workspace {
+  id    String @id
+  theme String @default("dark")
+  plantSort String @default("stage")
+}
+
+model Strain {
+  id          String @id @default(uuid())
+  name        String @unique
+  breeder     String @default("")
+  description String @default("")
+  generation  String @default("")
+  harvestMin  Int?
+  harvestMax  Int?
+  demo        Boolean @default(false)
+  plants      Plant[]
+  batches     Batch[]
+  photos      Photo[]
+  node        GeneticNode?
+}
+
+model Space {
+  id          String @id @default(uuid())
+  name        String
+  description String @default("")
+  dimensions  String @default("")
+  equipment   String @default("")
+  environment String @default("")
+  demo        Boolean @default(false)
+  assignments Assignment[]
+  journal     Journal[]
+}
+
+model Plant {
+  id          String @id @default(uuid())
+  code        String @unique
+  name        String
+  strainId    String
+  strain      Strain @relation(fields: [strainId], references: [id])
+  breeder     String @default("")
+  batchId     String?
+  batch       Batch? @relation(fields: [batchId], references: [id], onDelete: SetNull)
+  lifecycle   String @default("Photoperiod")
+  seedType    String @default("Feminized")
+  sex         String @default("Unknown")
+  germination String @default("")
+  sprout      String @default("")
+  flowering   String @default("")
+  harvestFrom String @default("")
+  harvestTo   String @default("")
+  durationMin Int?
+  durationMax Int?
+  harvested   String @default("")
+  stage       String @default("Seedling")
+  container   String @default("")
+  medium      String @default("")
+  notes       String @default("")
+  tags        String @default("")
+  archived    Boolean @default(false)
+  manualOrder Int?
+  demo        Boolean @default(false)
+  createdAt   DateTime @default(now())
+  assignments Assignment[]
+  journal     JournalPlant[]
+  photos      Photo[]
+  transactions Inventory[]
+  motherOf    Project[] @relation("Mother")
+  fatherOf    Project[] @relation("Father")
+  node        GeneticNode?
+}
+
+model Batch {
+  id          String @id @default(uuid())
+  strainId    String
+  strain      Strain @relation(fields: [strainId], references: [id])
+  breeder     String @default("")
+  lineage     String @default("")
+  generation  String @default("")
+  seedType    String @default("Feminized")
+  lifecycle   String @default("Photoperiod")
+  quantity    Int @default(0)
+  original    Int @default(0)
+  includeInCount Boolean @default(true)
+  acquired    String @default("")
+  storage     String @default("")
+  source      String @default("")
+  notes       String @default("")
+  tags        String @default("")
+  projectId   String?
+  project     Project? @relation(fields: [projectId], references: [id], onDelete: SetNull)
+  demo        Boolean @default(false)
+  plants      Plant[]
+  photos      Photo[]
+  transactions Inventory[]
+  node        GeneticNode?
+}
+
+model Inventory {
+  id      String @id @default(uuid())
+  batchId String
+  batch   Batch @relation(fields: [batchId], references: [id], onDelete: Cascade)
+  plantId String?
+  plant   Plant? @relation(fields: [plantId], references: [id], onDelete: SetNull)
+  type    String
+  delta   Int
+  date    String
+  notes   String @default("")
+  demo    Boolean @default(false)
+  @@index([batchId, date])
+}
+
+model Assignment {
+  id      String @id @default(uuid())
+  plantId String
+  plant   Plant @relation(fields: [plantId], references: [id], onDelete: Cascade)
+  spaceId String
+  space   Space @relation(fields: [spaceId], references: [id], onDelete: Restrict)
+  from    String
+  to      String?
+  demo    Boolean @default(false)
+  @@index([plantId, to])
+}
+
+model Journal {
+  id          String @id @default(uuid())
+  title       String
+  date        String
+  category    String
+  spaceId     String?
+  space       Space? @relation(fields: [spaceId], references: [id], onDelete: SetNull)
+  notes       String @default("")
+  temperature Float?
+  humidity    Float?
+  ph          Float?
+  volume      Float?
+  measurements String @default("")
+  tags        String @default("")
+  demo        Boolean @default(false)
+  plants      JournalPlant[]
+  photos      Photo[]
+  @@index([date])
+}
+
+model JournalPlant {
+  journalId String
+  plantId   String
+  journal   Journal @relation(fields: [journalId], references: [id], onDelete: Cascade)
+  plant     Plant @relation(fields: [plantId], references: [id], onDelete: Cascade)
+  @@id([journalId, plantId])
+}
+
+model Project {
+  id          String @id @default(uuid())
+  name        String
+  description String @default("")
+  motherId    String?
+  fatherId    String?
+  motherName  String @default("")
+  fatherName  String @default("")
+  motherProjectId String?
+  fatherProjectId String?
+  mother      Plant? @relation("Mother", fields: [motherId], references: [id], onDelete: Restrict)
+  father      Plant? @relation("Father", fields: [fatherId], references: [id], onDelete: Restrict)
+  motherProject Project? @relation("ProjectMother", fields: [motherProjectId], references: [id], onDelete: SetNull)
+  fatherProject Project? @relation("ProjectFather", fields: [fatherProjectId], references: [id], onDelete: SetNull)
+  motherOfProjects Project[] @relation("ProjectMother")
+  fatherOfProjects Project[] @relation("ProjectFather")
+  generation  String @default("")
+  started     String @default("")
+  crossed     String @default("")
+  completed   String @default("")
+  status      String @default("Planned")
+  notes       String @default("")
+  demo        Boolean @default(false)
+  batches     Batch[]
+  photos      Photo[]
+  milestones  Milestone[]
+  nodes       ProjectNode[]
+  related     ProjectLink[] @relation("FromProject")
+  connected   ProjectLink[] @relation("ToProject")
+  @@index([motherProjectId])
+  @@index([fatherProjectId])
+}
+
+model Milestone {
+  id        String @id @default(uuid())
+  projectId String
+  project   Project @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  date      String
+  title     String
+  notes     String @default("")
+  demo      Boolean @default(false)
+}
+
+model ProjectLink {
+  fromId String
+  toId   String
+  from   Project @relation("FromProject", fields: [fromId], references: [id], onDelete: Cascade)
+  to     Project @relation("ToProject", fields: [toId], references: [id], onDelete: Cascade)
+  @@id([fromId, toId])
+}
+
+model ProjectNode {
+  projectId String
+  nodeId    String
+  project   Project @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  node      GeneticNode @relation(fields: [nodeId], references: [id], onDelete: Cascade)
+  @@id([projectId, nodeId])
+}
+
+model GeneticNode {
+  id       String @id @default(uuid())
+  strainId String? @unique
+  plantId  String? @unique
+  batchId  String? @unique
+  strain   Strain? @relation(fields: [strainId], references: [id], onDelete: Cascade)
+  plant    Plant? @relation(fields: [plantId], references: [id], onDelete: Cascade)
+  batch    Batch? @relation(fields: [batchId], references: [id], onDelete: Cascade)
+  parents  Ancestry[] @relation("Child")
+  children Ancestry[] @relation("Parent")
+  projects ProjectNode[]
+  demo     Boolean @default(false)
+}
+
+model Ancestry {
+  childId  String
+  parentId String
+  role     String
+  child    GeneticNode @relation("Child", fields: [childId], references: [id], onDelete: Cascade)
+  parent   GeneticNode @relation("Parent", fields: [parentId], references: [id], onDelete: Cascade)
+  demo     Boolean @default(false)
+  @@id([childId, role])
+  @@index([parentId])
+}
+
+model Photo {
+  id        String @id @default(uuid())
+  date      String
+  caption   String @default("")
+  mime      String @default("image/webp")
+  original  Bytes?
+  thumbnail Bytes?
+  demoPath  String?
+  strainId  String?
+  plantId   String?
+  batchId   String?
+  journalId String?
+  projectId String?
+  strain    Strain? @relation(fields: [strainId], references: [id], onDelete: Cascade)
+  plant     Plant? @relation(fields: [plantId], references: [id], onDelete: Cascade)
+  batch     Batch? @relation(fields: [batchId], references: [id], onDelete: Cascade)
+  journal   Journal? @relation(fields: [journalId], references: [id], onDelete: Cascade)
+  project   Project? @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  demo      Boolean @default(false)
+  @@index([plantId, date])
+  @@index([strainId, date])
+}
+
+model Reminder {
+  id        String @id @default(uuid())
+  title     String
+  date      String
+  notes     String @default("")
+  done      Boolean @default(false)
+  repeatDays  Int @default(0)
+  repeatCount Int @default(0)
+  demo      Boolean @default(false)
+}

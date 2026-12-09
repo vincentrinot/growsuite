@@ -1,0 +1,2 @@
+ALTER TABLE "Strain" ADD COLUMN "harvestMin" INTEGER;
+ALTER TABLE "Strain" ADD COLUMN "harvestMax" INTEGER;

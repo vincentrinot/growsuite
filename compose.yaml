@@ -1,0 +1,13 @@
+services:
+  growsuite:
+    build: .
+    ports:
+      - "${GROWSUITE_BIND:-127.0.0.1}:${GROWSUITE_PORT:-3000}:3000"
+    environment:
+      GROWSUITE_DEMO: "${GROWSUITE_DEMO:-false}"
+    volumes:
+      - growsuite-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  growsuite-data:

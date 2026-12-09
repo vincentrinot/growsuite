@@ -1,0 +1,48 @@
+{
+  "name": "growsuite",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "db:setup": "node scripts/setup-db.cjs",
+    "postinstall": "prisma generate",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "catalog:import": "node scripts/import-breeder-reference.cjs",
+    "predev": "npm run db:setup && npm run catalog:import",
+    "prestart": "npm run db:setup && npm run catalog:import"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.1",
+    "@fontsource-variable/inter": "^5.3.1",
+    "@prisma/client": "5.22.0",
+    "@radix-ui/react-slot": "1.2.4",
+    "class-variance-authority": "0.7.1",
+    "lucide-react": "0.511.0",
+    "next": "15.5.29",
+    "prisma": "5.22.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "reactflow": "11.11.4",
+    "recharts": "^3.11.3",
+    "sharp": "0.35.6"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "autoprefixer": "10.4.27",
+    "postcss": "8.5.23",
+    "tailwindcss": "3.4.19",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "overrides": {
+    "next": {
+      "postcss": "8.5.23"
+    }
+  }
+}

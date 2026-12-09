@@ -1,0 +1,1 @@
+ALTER TABLE "Batch" ADD COLUMN "includeInCount" BOOLEAN NOT NULL DEFAULT true;

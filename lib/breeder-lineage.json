@@ -1,0 +1,1763 @@
+{
+  "snapshotDate": "2026-12-08",
+  "note": "Direct parents for 250 Mephisto Genetics listings from breeder product pages, plus Sunset Surfin' from SeedFinder. Maternal and paternal follow the published cross order. Ice³ and Mango Macaw are resolved from breeder page prose because a complete heritage line is unavailable. Sources are recorded per strain.",
+  "entries": [
+    {
+      "name": "Root Beer",
+      "maternal": "GMO Rootbeer",
+      "paternal": "Toof Decay",
+      "heritage": "GMO Rootbeer [Mean Gene (Freeborn Selections)/Skunktek] x Toof Decay",
+      "source": "https://eu.mephistogenetics.com/products/root-beer"
+    },
+    {
+      "name": "28 Haze Later",
+      "maternal": "Apollo Haze",
+      "paternal": "Root Beer",
+      "heritage": "Apollo Haze x Root Beer",
+      "source": "https://eu.mephistogenetics.com/products/28-haze-later"
+    },
+    {
+      "name": "Canna Fever",
+      "maternal": "Canna-Cheese (all CBD)",
+      "paternal": "Root Beer",
+      "heritage": "Canna-Cheese (all CBD) x Root Beer",
+      "source": "https://mephistogenetics.com/products/canna-fever"
+    },
+    {
+      "name": "Dosidious",
+      "maternal": "Do-si-delirium",
+      "paternal": "Root Beer",
+      "heritage": "Do-si-delirium x Root Beer",
+      "source": "https://eu.mephistogenetics.com/products/dosidious"
+    },
+    {
+      "name": "Nightmare on Fig Street",
+      "maternal": "Guava Fig",
+      "paternal": "Root Beer",
+      "heritage": "Guava Fig x Root Beer",
+      "source": "https://eu.mephistogenetics.com/products/nightmare-on-fig-street"
+    },
+    {
+      "name": "PsychO'z",
+      "maternal": "MephistO'z",
+      "paternal": "Root Beer",
+      "heritage": "MephistO'z x Root Beer",
+      "source": "https://eu.mephistogenetics.com/products/psychoz"
+    },
+    {
+      "name": "SAW berry",
+      "maternal": "Strawberry Nuggets × HubbleBubbleHaze",
+      "paternal": "Root Beer",
+      "heritage": "(Strawberry Nuggets x HubbleBubbleHaze) x Root Beer",
+      "source": "https://eu.mephistogenetics.com/products/saw-berry"
+    },
+    {
+      "name": "Sundae the 13th",
+      "maternal": "Sundae Thumper",
+      "paternal": "Root Beer",
+      "heritage": "Sundae Thumper x Root Beer",
+      "source": "https://mephistogenetics.com/products/sundae-the-13th"
+    },
+    {
+      "name": "The Bear Witch Project",
+      "maternal": "Bear Force One",
+      "paternal": "Root Beer",
+      "heritage": "Bear Force 1 x Root Beer",
+      "source": "https://eu.mephistogenetics.com/products/the-bear-witch-project"
+    },
+    {
+      "name": "The Hills Have Limes",
+      "maternal": "Lime Light",
+      "paternal": "Root Beer",
+      "heritage": "Lime Light (Kiwi Lime 1 x Rainbow Sundae 11) x Root Beer",
+      "source": "https://eu.mephistogenetics.com/products/the-hills-have-limes"
+    },
+    {
+      "name": "Mephmosa",
+      "maternal": "Mimosa",
+      "paternal": "Double Grape",
+      "heritage": "Mimosa [Symbiotic Genetics] x Double Grape",
+      "source": "https://mephistogenetics.com/products/mephmosa"
+    },
+    {
+      "name": "Beverly Hills Crop II",
+      "maternal": "Stilton Special",
+      "paternal": "Mephmosa",
+      "heritage": "Stilton Special x Mephmosa",
+      "source": "https://eu.mephistogenetics.com/products/beverly-hills-crop-ii"
+    },
+    {
+      "name": "G'Knight Rider",
+      "maternal": "Canna-Cheese",
+      "paternal": "Mephmosa",
+      "heritage": "Canna-Cheese x Mephmosa",
+      "source": "https://eu.mephistogenetics.com/products/gknight-rider"
+    },
+    {
+      "name": "Grape Walker, Texas Ranger",
+      "maternal": "Grape Walker Kush",
+      "paternal": "Mephmosa",
+      "heritage": "Grape Walker Kush x Mephmosa",
+      "source": "https://uk.mephistogenetics.com/products/grape-walker-texas-ranger"
+    },
+    {
+      "name": "Hawaii Five-O'z",
+      "maternal": "MephistO'z × Schoolyard Crush",
+      "paternal": "Mephmosa",
+      "heritage": "(MephistO'z x Schoolyard Crush) x Mephmosa",
+      "source": "https://mephistogenetics.com/products/hawaii-five-oz"
+    },
+    {
+      "name": "Magnum P.I.G",
+      "maternal": "Do-si-delirium",
+      "paternal": "Mephmosa",
+      "heritage": "Do-si-deliriuim x Mephmosa",
+      "source": "https://uk.mephistogenetics.com/products/magnum-p-i-g"
+    },
+    {
+      "name": "Mango & Cash",
+      "maternal": "Lord of the Runtz",
+      "paternal": "Mephmosa",
+      "heritage": "Lord of the Runtz (Kiwi Lime 1 x Mango Runtz) x Mephmosa",
+      "source": "https://mephistogenetics.com/products/mango-cash"
+    },
+    {
+      "name": "Miami Iced",
+      "maternal": "Tarte Tatin",
+      "paternal": "Mephmosa",
+      "heritage": "Tarte Tatin (Iced 'n' Baked x Appletizing) x Mephmosa",
+      "source": "https://uk.mephistogenetics.com/products/miami-iced"
+    },
+    {
+      "name": "Starsky & Hooch",
+      "maternal": "Space Hooch",
+      "paternal": "Mephmosa",
+      "heritage": "Space Hooch (Beary Berry Punch x Apollo Haze) x Mephmosa",
+      "source": "https://uk.mephistogenetics.com/products/starsky-hooch"
+    },
+    {
+      "name": "Do-si-delirium",
+      "maternal": "Do-si-dos",
+      "paternal": "Fugue State",
+      "heritage": "Do-si-dos [Archive Seed Bank] x Fugue State",
+      "source": "https://eu.mephistogenetics.com/products/do-si-delirium"
+    },
+    {
+      "name": "MephistO'z",
+      "maternal": "Sour Stomper × Double Grape",
+      "paternal": "Oooze",
+      "heritage": "(Sour Stomper x Double Grape) x Oooze [3rd Coast Genetics]",
+      "source": "https://eu.mephistogenetics.com/products/mephistoz"
+    },
+    {
+      "name": "5 O'z 5",
+      "maternal": "505 Headbanger",
+      "paternal": "MephistO'z",
+      "heritage": "505 Headbanger x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/5-oz-5"
+    },
+    {
+      "name": "Apple O'z",
+      "maternal": "Appletizing",
+      "paternal": "MephistO'z",
+      "heritage": "Appletizing x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/apple-oz"
+    },
+    {
+      "name": "Baked O'z",
+      "maternal": "Iced 'n' Baked",
+      "paternal": "MephistO'z",
+      "heritage": "Iced ‘n’ Baked x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/baked-oz"
+    },
+    {
+      "name": "Bubba O'z",
+      "maternal": "HubbleBubbleHaze",
+      "paternal": "MephistO'z",
+      "heritage": "HubbleBubbleHaze x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/bubba-oz"
+    },
+    {
+      "name": "Creme de la O'z",
+      "maternal": "Creme de la Chem",
+      "paternal": "MephistO'z",
+      "heritage": "Creme de la Chem x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/creme-de-la-oz"
+    },
+    {
+      "name": "Crushed O'z",
+      "maternal": "Mephisto's Grape Crush",
+      "paternal": "MephistO'z",
+      "heritage": "Mephisto's Grape Crush x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/crushed-oz"
+    },
+    {
+      "name": "Do-si-O'z",
+      "maternal": "Do-si-delirium",
+      "paternal": "MephistO'z",
+      "heritage": "Do-Si-Delirium x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/do-si-oz"
+    },
+    {
+      "name": "QuesO'z",
+      "maternal": "Northern Cheese Haze",
+      "paternal": "MephistO'z",
+      "heritage": "Northern Cheese Haze x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/quesoz"
+    },
+    {
+      "name": "RuntO'z",
+      "maternal": "Mango Runtz",
+      "paternal": "MephistO'z",
+      "heritage": "Mango Runtz x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/runtoz"
+    },
+    {
+      "name": "Sour O'z",
+      "maternal": "Sour Stomper",
+      "paternal": "MephistO'z",
+      "heritage": "Sour Stomper x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/sour-oz"
+    },
+    {
+      "name": "Sundae O'z",
+      "maternal": "Sundae Thumper",
+      "paternal": "MephistO'z",
+      "heritage": "Sundae Thumper x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/sundae-oz"
+    },
+    {
+      "name": "TKO'z",
+      "maternal": "Beary Berry Punch",
+      "paternal": "MephistO'z",
+      "heritage": "Beary Berry Punch x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/tkoz"
+    },
+    {
+      "name": "Rainbow Sundae 11",
+      "maternal": "RS11",
+      "paternal": "Sundae Thumper",
+      "heritage": "RS11 [Deep East Oakland Farms/Doja Pak] x Sundae Thumper",
+      "source": "https://eu.mephistogenetics.com/products/rainbow-sundae-11"
+    },
+    {
+      "name": "CBDip Dab",
+      "maternal": "Blue Auto CBD",
+      "paternal": "Rainbow Sundae 11",
+      "heritage": "Blue Auto CBD x Rainbow Sundae 11",
+      "source": "https://ca.mephistogenetics.com/products/cbdip-dap"
+    },
+    {
+      "name": "Crystal Blue",
+      "maternal": "Walter White BX1",
+      "paternal": "Rainbow Sundae 11",
+      "heritage": "Walter White BX1 x Rainbow Sundae 11",
+      "source": "https://eu.mephistogenetics.com/products/crystal-blue"
+    },
+    {
+      "name": "Headbangers Ball",
+      "maternal": "505 Headbanger",
+      "paternal": "Rainbow Sundae 11",
+      "heritage": "505 Headbanger x Rainbow Sundae 11",
+      "source": "https://mephistogenetics.com/products/headbangers-ball"
+    },
+    {
+      "name": "Mango Grove",
+      "maternal": "Mango Runtz",
+      "paternal": "Rainbow Sundae 11",
+      "heritage": "Mango Runtz x Rainbow Sundae 11",
+      "source": "https://eu.mephistogenetics.com/products/mango-grove"
+    },
+    {
+      "name": "Piggzy Stixx",
+      "maternal": "Appletizing",
+      "paternal": "Rainbow Sundae 11",
+      "heritage": "Appletizing x Rainbow Sundae 11",
+      "source": "https://eu.mephistogenetics.com/products/piggzy-stixx"
+    },
+    {
+      "name": "Princess Cake",
+      "maternal": "Iced 'n' Baked",
+      "paternal": "Rainbow Sundae 11",
+      "heritage": "Iced 'n' Baked x Rainbow Sundae 11",
+      "source": "https://eu.mephistogenetics.com/products/princess-cake"
+    },
+    {
+      "name": "Rainbow Road",
+      "maternal": "Old School Blues",
+      "paternal": "Rainbow Sundae 11",
+      "heritage": "Old School Blues x Rainbow Sundae 11",
+      "source": "https://eu.mephistogenetics.com/products/rainbow-road"
+    },
+    {
+      "name": "RainbO'z",
+      "maternal": "MephistO'z",
+      "paternal": "Rainbow Sundae 11",
+      "heritage": "MephistO'z x Rainbow Sundae 11",
+      "source": "https://eu.mephistogenetics.com/products/rainboz"
+    },
+    {
+      "name": "Strawberry Stardust",
+      "maternal": "Forgotten Strawberries",
+      "paternal": "Rainbow Sundae 11",
+      "heritage": "Forgotten Strawberries x Rainbow Sundae 11",
+      "source": "https://uk.mephistogenetics.com/products/strawberry-stardust"
+    },
+    {
+      "name": "Unicorn Drip",
+      "maternal": "Guava Fig",
+      "paternal": "Rainbow Sundae 11",
+      "heritage": "Guava Fig x Rainbow Sundae 11",
+      "source": "https://eu.mephistogenetics.com/products/unicorn-drip"
+    },
+    {
+      "name": "Butters' Breath",
+      "maternal": "Peanut Butter Breath",
+      "paternal": "Creme de la Chem",
+      "heritage": "Peanut Butter Breath [Thug Pug Genetics] x Creme de la Chem",
+      "source": "https://eu.mephistogenetics.com/products/butters-breath"
+    },
+    {
+      "name": "Cheesy Poofs",
+      "maternal": "Canna-Cheese (CBD)",
+      "paternal": "Butters' Breath",
+      "heritage": "Canna-Cheese (CBD) x Butters' Breath",
+      "source": "https://eu.mephistogenetics.com/products/cheesy-poofs"
+    },
+    {
+      "name": "Chocolate Salty Bo'z",
+      "maternal": "MephistO'z",
+      "paternal": "Butters' Breath",
+      "heritage": "MephistO'z x Butters' Breath",
+      "source": "https://mephistogenetics.com/products/chocolate-salty-boz"
+    },
+    {
+      "name": "General Disarray",
+      "maternal": "War Pigs",
+      "paternal": "Butters' Breath",
+      "heritage": "War Pigs (Old School Mango Haze x 505 Headbanger) x Butters' Breath",
+      "source": "https://eu.mephistogenetics.com/products/general-disarray"
+    },
+    {
+      "name": "Member Berries",
+      "maternal": "Member O's",
+      "paternal": "Butters' Breath",
+      "heritage": "Member Os' (Do-Si-Delirium x Crinkle Crunch) x Butters' Breath",
+      "source": "https://eu.mephistogenetics.com/products/member-berries"
+    },
+    {
+      "name": "Peaz Nuts",
+      "maternal": "Deez Nuggs",
+      "paternal": "Butters' Breath",
+      "heritage": "Deez Nuggs (Strawberry Nuggets x Orange Diesel) x Butters' Breath",
+      "source": "https://eu.mephistogenetics.com/products/peaz-nuts"
+    },
+    {
+      "name": "Professor Chaos",
+      "maternal": "Walter White BX1",
+      "paternal": "Butters' Breath",
+      "heritage": "Walter White BX1 x Butters' Breath",
+      "source": "https://eu.mephistogenetics.com/products/professor-chaos"
+    },
+    {
+      "name": "Scuzzlebutt",
+      "maternal": "Grape Walker Kush",
+      "paternal": "Butters' Breath",
+      "heritage": "Grape Walker Kush x Butters' Breath",
+      "source": "https://eu.mephistogenetics.com/products/scuzzlebutt"
+    },
+    {
+      "name": "Strawberry Authoritah",
+      "maternal": "Dodgy Jammers",
+      "paternal": "Butters' Breath",
+      "heritage": "Dodgy Jammers x Butters' Breath",
+      "source": "https://eu.mephistogenetics.com/products/strawberry-authoritah"
+    },
+    {
+      "name": "Tweek's Tweak",
+      "maternal": "Sour Crack",
+      "paternal": "Butters' Breath",
+      "heritage": "Sour Crack x Butters' Breath",
+      "source": "https://eu.mephistogenetics.com/products/tweeks-tweak"
+    },
+    {
+      "name": "Bear Force One",
+      "maternal": "Sour Power OG",
+      "paternal": "3 Bears OG",
+      "heritage": "Sour Power OG [Karma Genetics] x 3 Bears OG",
+      "source": "https://eu.mephistogenetics.com/products/bear-force-one"
+    },
+    {
+      "name": "Afterburner",
+      "maternal": "Livers Bx1",
+      "paternal": "Bear Force One",
+      "heritage": "Livers BX1 x Bear Force 1",
+      "source": "https://eu.mephistogenetics.com/products/afterburner"
+    },
+    {
+      "name": "Blue Force 1",
+      "maternal": "Blue Auto CBD",
+      "paternal": "Bear Force One",
+      "heritage": "Blue Auto CBD x Bear Force 1",
+      "source": "https://eu.mephistogenetics.com/products/blue-force-1"
+    },
+    {
+      "name": "CommandO'z",
+      "maternal": "Lemon O'z",
+      "paternal": "Bear Force One",
+      "heritage": "Lemon O'z (MephistO'z x Skylar White) x Bear Force 1",
+      "source": "https://eu.mephistogenetics.com/products/commandoz"
+    },
+    {
+      "name": "Dessert Storm",
+      "maternal": "Sundae Thumper",
+      "paternal": "Bear Force One",
+      "heritage": "Sundae Thumper x Bear Force 1",
+      "source": "https://eu.mephistogenetics.com/products/dessert-storm"
+    },
+    {
+      "name": "Kiwi Tango",
+      "maternal": "El Chemi Kiwi",
+      "paternal": "Bear Force One",
+      "heritage": "El Chemi Kiwi (Creme de la Chem x Sour Stomper) x Bear Force 1",
+      "source": "https://eu.mephistogenetics.com/products/kiwi-tango"
+    },
+    {
+      "name": "Lieutenant Dank",
+      "maternal": "Major Toke",
+      "paternal": "Bear Force One",
+      "heritage": "Major Toke (Old School Blues x Apollo Haze) x Bear Force 1",
+      "source": "https://eu.mephistogenetics.com/products/lieutenant-dank"
+    },
+    {
+      "name": "M*A*S*H*E*D",
+      "maternal": "War Pigs",
+      "paternal": "Bear Force One",
+      "heritage": "War Pigs (Old School Mango Haze x 505 Headbanger) x Bear Force 1",
+      "source": "https://eu.mephistogenetics.com/products/m-a-s-h-e-d"
+    },
+    {
+      "name": "Major Stomp",
+      "maternal": "Sour Stomper",
+      "paternal": "Bear Force One",
+      "heritage": "Sour Stomper x Bear Force 1",
+      "source": "https://eu.mephistogenetics.com/products/major-stomp"
+    },
+    {
+      "name": "Guava Fig",
+      "maternal": "Guava Fig [Fig Farms]",
+      "paternal": "Double Grape",
+      "heritage": "Guava Fig [Fig Farms] x Double Grape",
+      "source": "https://mephistogenetics.com/products/guava-fig"
+    },
+    {
+      "name": "Big PUNch",
+      "maternal": "Guava Fig",
+      "paternal": "Beary Berry Punch",
+      "heritage": "Guava Fig x Beary Berry Punch",
+      "source": "https://eu.mephistogenetics.com/products/big-punch"
+    },
+    {
+      "name": "Blu Tang Clan",
+      "maternal": "Old School Blues",
+      "paternal": "Guava Fig",
+      "heritage": "Old School Blues x Guava Fig",
+      "source": "https://eu.mephistogenetics.com/products/blu-tang-clan"
+    },
+    {
+      "name": "C.R.E.A.M",
+      "maternal": "Gelauto N°33",
+      "paternal": "Guava Fig",
+      "heritage": "Gelauto #33 x Guava Fig",
+      "source": "https://eu.mephistogenetics.com/products/c-r-e-a-m"
+    },
+    {
+      "name": "Flava Flav",
+      "maternal": "Mephisto's Grape Crush",
+      "paternal": "Guava Fig",
+      "heritage": "Mephisto's Grape Crush x Guava Fig",
+      "source": "https://eu.mephistogenetics.com/products/flava-flav"
+    },
+    {
+      "name": "Informer OG",
+      "maternal": "Polar Bear OG",
+      "paternal": "Guava Fig",
+      "heritage": "Polar Bear OG (3 Bears OG x Iced 'n' Baked) x Guava Fig",
+      "source": "https://eu.mephistogenetics.com/products/informer-og"
+    },
+    {
+      "name": "LL Cool Fig",
+      "maternal": "Universal Love",
+      "paternal": "Guava Fig",
+      "heritage": "Universal Love (Mephisto's Wedding x Alien vs Triangle) x Guava Fig",
+      "source": "https://eu.mephistogenetics.com/products/ll-cool-fig"
+    },
+    {
+      "name": "Notorious F.I.G",
+      "maternal": "HubbaBubbaHaze",
+      "paternal": "Guava Fig",
+      "heritage": "HubbaBubbaHaze x Guava Fig",
+      "source": "https://eu.mephistogenetics.com/products/notorious-f-i-g"
+    },
+    {
+      "name": "Playas, Pimps & HO'z",
+      "maternal": "MephistO'z",
+      "paternal": "Guava Fig",
+      "heritage": "MephistO'z x Guava Fig",
+      "source": "https://mephistogenetics.com/products/playas-pimps-hoz"
+    },
+    {
+      "name": "Tribe Called Rest",
+      "maternal": "Blue Auto CBD",
+      "paternal": "Guava Fig",
+      "heritage": "Blue Auto CBD x Guava Fig",
+      "source": "https://eu.mephistogenetics.com/products/tribe-called-rest"
+    },
+    {
+      "name": "Purple Nuggets",
+      "maternal": "Sour Strawberry Kush",
+      "paternal": "24 Carat F3 - Pink Pheno",
+      "heritage": "Sour Strawberry Kush (Bog Seeds) x 24 Carat F3 - Pink Pheno",
+      "source": "https://uk.mephistogenetics.com/products/purple-nuggets-1"
+    },
+    {
+      "name": "Old School Purple Nuggets",
+      "maternal": "Old School Mango Haze",
+      "paternal": "Purple Nuggets",
+      "heritage": "Old School Mango Haze x Purple Nuggets F5",
+      "source": "https://eu.mephistogenetics.com/products/old-school-purple-nuggets"
+    },
+    {
+      "name": "1:Walt",
+      "maternal": "Canna-Cheese (all CBD)",
+      "paternal": "Walter White Bx1",
+      "heritage": "Canna-Cheese (all CBD) x Walter White Bx1",
+      "source": "https://eu.mephistogenetics.com/products/1-walt"
+    },
+    {
+      "name": "12 Assed Raven",
+      "maternal": "4 Assed Monkey × 3 Bears OG",
+      "paternal": "Ravenberry",
+      "heritage": "(4 Assed Monkey x 3 Bears OG) x Ravenberry",
+      "source": "https://eu.mephistogenetics.com/products/12-assed-raven"
+    },
+    {
+      "name": "24 Carat",
+      "maternal": "Sour Boggle",
+      "paternal": "Breeding Auto Purple Indica",
+      "heritage": "Sour Boggle (BOG Seeds) x Breeding Auto Purple Indica",
+      "source": "https://eu.mephistogenetics.com/products/24-carat"
+    },
+    {
+      "name": "3 Bears OG",
+      "maternal": "Bear OG A.K.A Karma's OG",
+      "paternal": "Triangle F3",
+      "heritage": "Bear OG A.K.A Karma's OG [Karma Genetics] x Triangle F3",
+      "source": "https://eu.mephistogenetics.com/products/3-bears-og"
+    },
+    {
+      "name": "3wok OG",
+      "maternal": "Skywalker",
+      "paternal": "3 Bears OG",
+      "heritage": "Skywalker x 3 Bears OG",
+      "source": "https://eu.mephistogenetics.com/products/3wok-og"
+    },
+    {
+      "name": "4 Assed Monkey",
+      "maternal": "Gorilla Glue #4",
+      "paternal": "Grape Crinkle",
+      "heritage": "Gorilla Glue #4 [Joesy Whales cut] x Grape Crinkle",
+      "source": "https://eu.mephistogenetics.com/products/4-assed-monkey"
+    },
+    {
+      "name": "505 Headbanger",
+      "maternal": "Headbanger",
+      "paternal": "Fugue State",
+      "heritage": "Headbanger [Karma Genetics] (Sour Diesel K.G. cut x Biker Kush V1) x Fugue State",
+      "source": "https://eu.mephistogenetics.com/products/505-headbanger"
+    },
+    {
+      "name": "Alien vs. Triangle",
+      "maternal": "Ripley's OG",
+      "paternal": "Triangle",
+      "heritage": "Ripley's OG x Triangle",
+      "source": "https://eu.mephistogenetics.com/products/alien-vs-triangle"
+    },
+    {
+      "name": "Amethyst Nuggets",
+      "maternal": "Pigletta's Purple Haze",
+      "paternal": "Strawberry Nuggets",
+      "heritage": "Pigletta's Purple Haze x Strawberry Nuggets",
+      "source": "https://eu.mephistogenetics.com/products/amethyst-nuggets"
+    },
+    {
+      "name": "Amnesia Axe Master",
+      "maternal": "Pigletta's Purple Haze",
+      "paternal": "Do-si-delirium",
+      "heritage": "Pigletta's Purple Haze x Do-si-delirium",
+      "source": "https://eu.mephistogenetics.com/products/amnesia-axe-master"
+    },
+    {
+      "name": "Apollo Haze",
+      "maternal": "Apollo Haze [Brothers Grimm]",
+      "paternal": "Mango Smile",
+      "heritage": "Apollo Haze [Brothers Grimm] x Mango Smile",
+      "source": "https://eu.mephistogenetics.com/products/apollo-haze"
+    },
+    {
+      "name": "Apothecary Haze",
+      "maternal": "Old School Blues",
+      "paternal": "Canna-Cheese (all CBD)",
+      "heritage": "Old School Blues x Canna-Cheese (all CBD)",
+      "source": "https://eu.mephistogenetics.com/products/apothecary-haze"
+    },
+    {
+      "name": "Apple Crush",
+      "maternal": "Appletizer",
+      "paternal": "Schoolyard Crush",
+      "heritage": "Appletizer x Schoolyard Crush",
+      "source": "https://eu.mephistogenetics.com/products/apple-crush"
+    },
+    {
+      "name": "Apple of Eden",
+      "maternal": "24 Carat",
+      "paternal": "Appletizer",
+      "heritage": "24 Carat x Appletizer",
+      "source": "https://eu.mephistogenetics.com/products/apple-of-eden"
+    },
+    {
+      "name": "Appletizing",
+      "maternal": "Glitter Apples",
+      "paternal": "Samsquanch OG",
+      "heritage": "Glitter Apples (Grease Monkey x Sour Apple IBL) [Alien Genetics] x Samsquanch OG F4",
+      "source": "https://eu.mephistogenetics.com/products/appletizing"
+    },
+    {
+      "name": "Area 505",
+      "maternal": "505 Headbanger",
+      "paternal": "Apollo Haze",
+      "heritage": "505 Headbanger x Apollo Haze",
+      "source": "https://eu.mephistogenetics.com/products/area-505"
+    },
+    {
+      "name": "Astrofog",
+      "maternal": "Do-si-delirium",
+      "paternal": "Apollo Haze",
+      "heritage": "Do-si-delirium x Apollo Haze",
+      "source": "https://eu.mephistogenetics.com/products/astrofog"
+    },
+    {
+      "name": "Augustus Glue",
+      "maternal": "Gold Glue",
+      "paternal": "Mango Runtz",
+      "heritage": "Gold Glue x Mango Runtz",
+      "source": "https://eu.mephistogenetics.com/products/augustus-glue"
+    },
+    {
+      "name": "Aunt Ginny's Elixir",
+      "maternal": "Jacky CBD F3.3",
+      "paternal": "Walter White",
+      "heritage": "Jacky CBD F3.3 x Walter White (Mitch’s Pick)",
+      "source": "https://eu.mephistogenetics.com/products/aunt-ginnys-elixir"
+    },
+    {
+      "name": "B-day Cake O'z",
+      "maternal": "Mephisto's Wedding",
+      "paternal": "MephistO'z",
+      "heritage": "Mephisto's Wedding x MephistO'z",
+      "source": "https://mephistogenetics.com/products/birthday-cakeoz"
+    },
+    {
+      "name": "Bear Assed Monkey",
+      "maternal": "3 Bears OG",
+      "paternal": "4 Assed Monkey",
+      "heritage": "3 Bears OG x 4 Assed Monkey",
+      "source": "https://eu.mephistogenetics.com/products/bear-assed-monkey"
+    },
+    {
+      "name": "Bear Chillz",
+      "maternal": "3 Bears OG",
+      "paternal": "Sundae Thumper",
+      "heritage": "3 Bears OG x Sundae Thumper",
+      "source": "https://eu.mephistogenetics.com/products/bear-chillz"
+    },
+    {
+      "name": "Bear Knuckles",
+      "maternal": "3 Bears OG",
+      "paternal": "505 Headbanger",
+      "heritage": "3 Bears OG x 505 Headbanger",
+      "source": "https://eu.mephistogenetics.com/products/bear-knuckles"
+    },
+    {
+      "name": "Bearmouth",
+      "maternal": "Toof Decay",
+      "paternal": "Beary Berry Punch",
+      "heritage": "Toof Decay x Beary Berry Punch",
+      "source": "https://eu.mephistogenetics.com/products/bearmouth"
+    },
+    {
+      "name": "Beary Berry Punch",
+      "maternal": "Wedding Punch",
+      "paternal": "3 Bears OG",
+      "heritage": "Wedding Punch [Seed Junky Genetics] x 3 Bears OG",
+      "source": "https://eu.mephistogenetics.com/products/beary-berry-punch"
+    },
+    {
+      "name": "Beary O’z",
+      "maternal": "3 Bears OG",
+      "paternal": "MephistO'z",
+      "heritage": "3 Bears OG x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/bearyo-z"
+    },
+    {
+      "name": "Beary White",
+      "maternal": "3 Bears OG",
+      "paternal": "Walter White",
+      "heritage": "3 Bears OG x Walter White",
+      "source": "https://eu.mephistogenetics.com/products/beary-white"
+    },
+    {
+      "name": "Berry Beast",
+      "maternal": "Samsquanch",
+      "paternal": "Ravenberry",
+      "heritage": "Samsquanch x Ravenberry",
+      "source": "https://eu.mephistogenetics.com/products/berry-beast"
+    },
+    {
+      "name": "Biff's Piff",
+      "maternal": "Pigletta's Purple Haze",
+      "paternal": "Walter White Bx1",
+      "heritage": "Pigletta's Purple Haze x Walter White Bx1",
+      "source": "https://eu.mephistogenetics.com/products/biffs-piff"
+    },
+    {
+      "name": "Bigfoot Baked Alaska",
+      "maternal": "Samsquanch OG",
+      "paternal": "Iced 'n' Baked",
+      "heritage": "Samsquanch OG x Iced ‘n’ Baked",
+      "source": "https://eu.mephistogenetics.com/products/bigfoot-baked-alaska"
+    },
+    {
+      "name": "Blackberry Cookies",
+      "maternal": "Forgotten Cookies",
+      "paternal": "Ravenberry",
+      "heritage": "Forgotten Cookies x Ravenberry",
+      "source": "https://mephistogenetics.com/products/blackberry-cookies"
+    },
+    {
+      "name": "Blood Orange Blues",
+      "maternal": "Blood Orange Haze",
+      "paternal": "Old School Blues",
+      "heritage": "Blood Orange Haze x Old School Blues",
+      "source": "https://eu.mephistogenetics.com/products/blood-orange-blues"
+    },
+    {
+      "name": "Blue C-Birdie",
+      "maternal": "Blue Auto CBD",
+      "paternal": "Ravenberry",
+      "heritage": "Blue Auto CBD x Ravenberry",
+      "source": "https://eu.mephistogenetics.com/products/blue-c-birdie"
+    },
+    {
+      "name": "Blue Persuasion",
+      "maternal": "Skylar White",
+      "paternal": "Old School Blues",
+      "heritage": "Skylar White x Old School Blues",
+      "source": "https://eu.mephistogenetics.com/products/blue-persuasion"
+    },
+    {
+      "name": "Blue Pie O'z",
+      "maternal": "Toof Decay",
+      "paternal": "MephistO'z",
+      "heritage": "Toof Decay x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/blueberry-pieoz"
+    },
+    {
+      "name": "Boda Azul",
+      "maternal": "Mephisto's Wedding",
+      "paternal": "Old School Blues",
+      "heritage": "Mephisto's Wedding x Old School Blues",
+      "source": "https://eu.mephistogenetics.com/products/boda-azul"
+    },
+    {
+      "name": "Brain Freeze",
+      "maternal": "Iced 'n' Baked",
+      "paternal": "Do-si-delirium",
+      "heritage": "Iced 'n' Baked x Do-si-delirium",
+      "source": "https://eu.mephistogenetics.com/products/brain-freeze"
+    },
+    {
+      "name": "Bubba-Thumps",
+      "maternal": "Hubbabubbasmelloscope",
+      "paternal": "Sundae Thumper",
+      "heritage": "Hubbabubbasmelloscope x Sundae Thumper",
+      "source": "https://eu.mephistogenetics.com/products/bubba-thumps"
+    },
+    {
+      "name": "Bubbasquanch",
+      "maternal": "Samsquanch OG",
+      "paternal": "Hubbabubbasmelloscope",
+      "heritage": "Samsquanch OG x Hubbabubbasmelloscope",
+      "source": "https://eu.mephistogenetics.com/products/bubbasquanch"
+    },
+    {
+      "name": "Buckfast OG",
+      "maternal": "Appletizer",
+      "paternal": "505 Headbanger",
+      "heritage": "Appletizer x 505 Headbanger",
+      "source": "https://eu.mephistogenetics.com/products/buckfast-og"
+    },
+    {
+      "name": "Canna-Cheese 1:1",
+      "maternal": "Cannatonic",
+      "paternal": "Northern Cheese Haze",
+      "heritage": "Cannatonic x Northern Cheese Haze",
+      "source": "https://eu.mephistogenetics.com/products/canna-cheese-1-1"
+    },
+    {
+      "name": "Cantina Band",
+      "maternal": "Skywalker",
+      "paternal": "505 Headbanger",
+      "heritage": "Skywalker x 505 Headbanger",
+      "source": "https://eu.mephistogenetics.com/products/cantina-band"
+    },
+    {
+      "name": "CBDank",
+      "maternal": "Canna-Cheese (all CBD)",
+      "paternal": "Mango Runtz",
+      "heritage": "Canna-Cheese (all CBD) x Mango Runtz",
+      "source": "https://eu.mephistogenetics.com/products/cbdank"
+    },
+    {
+      "name": "Charlie's Crush",
+      "maternal": "Schoolyard Crush",
+      "paternal": "Mango Runtz",
+      "heritage": "Schoolyard Crush x Mango Runtz",
+      "source": "https://eu.mephistogenetics.com/products/charlies-crush"
+    },
+    {
+      "name": "Cheezy Bizkitz",
+      "maternal": "MephistO'z",
+      "paternal": "Canna-Cheese (all CBD)",
+      "heritage": "MephistO'z x Canna-Cheese (all CBD)",
+      "source": "https://ca.mephistogenetics.com/products/cheezy-bizkitz"
+    },
+    {
+      "name": "Chemdogging",
+      "maternal": "ChemD IBL",
+      "paternal": "Old School Sativa Breeding Auto",
+      "heritage": "ChemD IBL (Rez) x Old School Sativa Breeding Auto",
+      "source": "https://mephistogenetics.com/products/chemdogging"
+    },
+    {
+      "name": "Cherry on Top",
+      "maternal": "Schoolyard Crush",
+      "paternal": "Gelato #33",
+      "heritage": "Schoolyard Crush x Gelato #33",
+      "source": "https://eu.mephistogenetics.com/products/cherry-on-top"
+    },
+    {
+      "name": "Cobalt Kiwi",
+      "maternal": "El Chemi Kiwi",
+      "paternal": "Old School Blues",
+      "heritage": "El Chemi Kiwi x Old School Blues",
+      "source": "https://eu.mephistogenetics.com/products/cobalt-kiwi"
+    },
+    {
+      "name": "Cobbler Crisp",
+      "maternal": "Strawberry Mango Crumble",
+      "paternal": "Appletizer",
+      "heritage": "Strawberry Mango Crumble x Appletizer",
+      "source": "https://eu.mephistogenetics.com/products/cobbler-crisp"
+    },
+    {
+      "name": "Cookie O'z",
+      "maternal": "Forum Stomper",
+      "paternal": "MephistO'z",
+      "heritage": "Forum Stomper x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/cookies-oz"
+    },
+    {
+      "name": "Cream Cheese",
+      "maternal": "Northern Cheese Haze",
+      "paternal": "Iced 'n' Baked",
+      "heritage": "Northern Cheese Haze x Iced 'n' Baked",
+      "source": "https://eu.mephistogenetics.com/products/creme-cheese"
+    },
+    {
+      "name": "Creamzicle",
+      "maternal": "Super Orange Haze",
+      "paternal": "Sundae Thumper",
+      "heritage": "Super Orange Haze x Sundae Thumper",
+      "source": "https://eu.mephistogenetics.com/products/creamzicle"
+    },
+    {
+      "name": "Creme Bubbly",
+      "maternal": "Creme de la Chem",
+      "paternal": "Hubblebubblesmelloscope",
+      "heritage": "Creme de la Chem x Hubblebubblesmelloscope",
+      "source": "https://eu.mephistogenetics.com/products/creme-bubbly"
+    },
+    {
+      "name": "Creme de la Chem",
+      "maternal": "Stardawg Illuminati",
+      "paternal": "Chemdogging",
+      "heritage": "Stardawg Illuminati [clone only] x Chemdogging",
+      "source": "https://eu.mephistogenetics.com/products/creme-de-la-chem"
+    },
+    {
+      "name": "Creme O'z",
+      "maternal": "White Creme",
+      "paternal": "MephistO'z",
+      "heritage": "White Creme x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/cremeoz"
+    },
+    {
+      "name": "Creme-Tasmo",
+      "maternal": "Creme de la Chem",
+      "paternal": "Fantasmo Express",
+      "heritage": "Creme de la Chem x Fantasmo Express",
+      "source": "https://eu.mephistogenetics.com/products/creme-tasmo"
+    },
+    {
+      "name": "Crumble ‘n’ Cream",
+      "maternal": "Appletizing",
+      "paternal": "Gelato #33",
+      "heritage": "Appletizing x Gelato #33",
+      "source": "https://eu.mephistogenetics.com/products/crumble-n-cream"
+    },
+    {
+      "name": "Cura Verde",
+      "maternal": "Canna-Cheese (all CBD)",
+      "paternal": "Kiwi Lime 1",
+      "heritage": "Canna-Cheese (all CBD) x Kiwi Lime 1",
+      "source": "https://eu.mephistogenetics.com/products/cura-verde"
+    },
+    {
+      "name": "Deathstar Delicious",
+      "maternal": "Skywalker",
+      "paternal": "Appletizer",
+      "heritage": "Skywalker x Appletizer",
+      "source": "https://eu.mephistogenetics.com/products/deathstar-delicious"
+    },
+    {
+      "name": "Deep Purple Crush",
+      "maternal": "Treble Grape",
+      "paternal": "505 Headbanger",
+      "heritage": "Treble Grape (Double Grape x Grape Crinkle) x 505 Headbanger",
+      "source": "https://eu.mephistogenetics.com/products/deep-purple-crush"
+    },
+    {
+      "name": "Deez Nuggs",
+      "maternal": "Strawberry Nuggets",
+      "paternal": "Orange Diesel",
+      "heritage": "Strawberry Nuggets x Orange Diesel",
+      "source": "https://eu.mephistogenetics.com/products/deez-nuggs"
+    },
+    {
+      "name": "Dodgy Jammers",
+      "maternal": "Forum Stomper",
+      "paternal": "Strawberry Nuggets",
+      "heritage": "Forum Stomper x Strawberry Nuggets",
+      "source": "https://eu.mephistogenetics.com/products/dodgy-jammers"
+    },
+    {
+      "name": "Don Drizzle",
+      "maternal": "El Chemi Kiwi",
+      "paternal": "Gelato #33",
+      "heritage": "El Chemi Kiwi (Creme de la Chem x Sour Stomper) x Gelato #33",
+      "source": "https://eu.mephistogenetics.com/products/don-drizzle"
+    },
+    {
+      "name": "Dosi-DeLorean",
+      "maternal": "Walter White BX1",
+      "paternal": "Do-si-delirium",
+      "heritage": "Walter White BX1 x Do-si-delirium",
+      "source": "https://eu.mephistogenetics.com/products/dosi-delorean"
+    },
+    {
+      "name": "Double Delirium",
+      "maternal": "Do-si-delirium",
+      "paternal": "505 Headbanger",
+      "heritage": "Do-si-delirium x 505 Headbanger",
+      "source": "https://eu.mephistogenetics.com/products/double-delirium"
+    },
+    {
+      "name": "Double Grape",
+      "maternal": "Sour Stomper",
+      "paternal": "Grape Crinkle",
+      "heritage": "Sour Stomper x Grape Crinkle",
+      "source": "https://eu.mephistogenetics.com/products/double-grape"
+    },
+    {
+      "name": "Ectoplasma",
+      "maternal": "Ghost Toof",
+      "paternal": "Old School Blues",
+      "heritage": "Ghost Toof x Old School Blues",
+      "source": "https://eu.mephistogenetics.com/products/ectoplasma"
+    },
+    {
+      "name": "Eiffel 65",
+      "maternal": "Forgotten Cookies",
+      "paternal": "Old School Blues",
+      "heritage": "Forgotten Cookies x Old School Blues",
+      "source": "https://eu.mephistogenetics.com/products/eiffel-65"
+    },
+    {
+      "name": "Electric Citrus",
+      "maternal": "Super Orange Haze",
+      "paternal": "505 Headbanger",
+      "heritage": "Super Orange Haze x 505 Headbanger",
+      "source": "https://eu.mephistogenetics.com/products/electric-citrus"
+    },
+    {
+      "name": "Fairy Cake",
+      "maternal": "Toof Decay",
+      "paternal": "Iced 'n' Baked",
+      "heritage": "Toof Decay x Iced 'n' Baked",
+      "source": "https://eu.mephistogenetics.com/products/fairy-cake"
+    },
+    {
+      "name": "Falcon-Berry OG",
+      "maternal": "Strawbba the Hutt",
+      "paternal": "Ravenberry",
+      "heritage": "Strawbba the Hutt (Strawberry Nuggets x Skywalker) x Ravenberry",
+      "source": "https://eu.mephistogenetics.com/products/falcon-berry-og"
+    },
+    {
+      "name": "Fantasmo Express",
+      "maternal": "OG Ghost Train haze #1",
+      "paternal": "Breeding Auto WW1",
+      "heritage": "OG Ghost Train haze #1 (RareDankness) x Breeding Auto WW1",
+      "source": "https://uk.mephistogenetics.com/products/fantasmo-express"
+    },
+    {
+      "name": "Flamingo Fusion",
+      "maternal": "Pink Panama",
+      "paternal": "Ravenberry",
+      "heritage": "Pink Panama x Ravenberry",
+      "source": "https://eu.mephistogenetics.com/products/flamingo-fusion"
+    },
+    {
+      "name": "Forget Me Nots",
+      "maternal": "Funky Mangifera",
+      "paternal": "Do-si-delirium",
+      "heritage": "Funky Mangifera x Do-si-delirium",
+      "source": "https://eu.mephistogenetics.com/products/forget-me-nots"
+    },
+    {
+      "name": "Forgotten Cookies",
+      "maternal": "Forum Stomper",
+      "paternal": "Fugue State",
+      "heritage": "Forum Stomper (Girl Scout Cookies x Sour Stomper) x Fugue State (Amnesia Haze BX1 x Walter White)",
+      "source": "https://uk.mephistogenetics.com/products/forgotten-cookies"
+    },
+    {
+      "name": "Forgotten Strawberries",
+      "maternal": "Strawberry Nuggets",
+      "paternal": "Fugue State",
+      "heritage": "Strawberry Nuggets x Fugue State",
+      "source": "https://eu.mephistogenetics.com/products/forgotten-strawberries"
+    },
+    {
+      "name": "Forum Stomper",
+      "maternal": "Girl Scout Cookies Forum Cut",
+      "paternal": "Sour Stomper",
+      "heritage": "Girl Scout Cookies Forum Cut [clone only] x Sour Stomper F4",
+      "source": "https://ca.mephistogenetics.com/products/forum-stomper"
+    },
+    {
+      "name": "Frozen Sunny-D",
+      "maternal": "Super Orange Haze",
+      "paternal": "Iced 'n' Baked",
+      "heritage": "Super Orange Haze x Iced 'n' Baked",
+      "source": "https://eu.mephistogenetics.com/products/frozen-sunny-d"
+    },
+    {
+      "name": "Fugue State",
+      "maternal": "Amnesia Haze Bx1",
+      "paternal": "Walter White",
+      "heritage": "Amnesia Haze Bx1 [Archive Seeds] x Walter White F5",
+      "source": "https://eu.mephistogenetics.com/products/fugue-state"
+    },
+    {
+      "name": "Galactic Gelato",
+      "maternal": "Skystomper 2.0",
+      "paternal": "Iced 'n' Baked",
+      "heritage": "Skystomper 2.0 x Iced 'n' Baked",
+      "source": "https://eu.mephistogenetics.com/products/galactic-gelato"
+    },
+    {
+      "name": "Gasoline Dream",
+      "maternal": "Creme de la Chem",
+      "paternal": "Sundae Thumper",
+      "heritage": "Creme de la Chem x Sundae Thumper",
+      "source": "https://eu.mephistogenetics.com/products/gasoline-dream"
+    },
+    {
+      "name": "Gelato Junction",
+      "maternal": "Fantasmo Express",
+      "paternal": "Sundae Thumper",
+      "heritage": "Fantasmo Express x Sundae Thumper",
+      "source": "https://eu.mephistogenetics.com/products/gelato-junction"
+    },
+    {
+      "name": "Gelauto N°33",
+      "maternal": "Gelato 33",
+      "paternal": "Sour Stomper",
+      "heritage": "Gelato 33 [Seed Junky Genetics] x Sour Stomper",
+      "source": "https://eu.mephistogenetics.com/products/gelauto-n-33"
+    },
+    {
+      "name": "Ghost Toof",
+      "maternal": "Fantasmo Express",
+      "paternal": "Toof Decay",
+      "heritage": "Fantasmo Express x Toof Decay",
+      "source": "https://eu.mephistogenetics.com/products/ghost-toof"
+    },
+    {
+      "name": "Glasgow Kiss",
+      "maternal": "Beary Berry Punch",
+      "paternal": "505 Headbanger",
+      "heritage": "Beary Berry Punch x 505 Headbanger",
+      "source": "https://eu.mephistogenetics.com/products/glasgow-kiss"
+    },
+    {
+      "name": "Glitter Biscuits",
+      "maternal": "Orange Biscuits",
+      "paternal": "Appletizer",
+      "heritage": "Orange Biscuits x Appletizer",
+      "source": "https://eu.mephistogenetics.com/products/glitter-biscuits"
+    },
+    {
+      "name": "Gobstomper",
+      "maternal": "Sour Stomper",
+      "paternal": "Mango Runtz",
+      "heritage": "Sour Stomper x Mango Runtz",
+      "source": "https://eu.mephistogenetics.com/products/gobstomper"
+    },
+    {
+      "name": "Gold Glue",
+      "maternal": "24 Carat",
+      "paternal": "4 Assed Monkey",
+      "heritage": "24 Carat x 4 Assed Monkey",
+      "source": "https://eu.mephistogenetics.com/products/gold-glue"
+    },
+    {
+      "name": "Golden O'z",
+      "maternal": "24 Carat",
+      "paternal": "MephistO'z",
+      "heritage": "24 Carat x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/goldenoz"
+    },
+    {
+      "name": "Grade 10",
+      "maternal": "Samsquanch OG",
+      "paternal": "Schoolyard Crush",
+      "heritage": "Samsquanch OG x Schoolyard Crush",
+      "source": "https://eu.mephistogenetics.com/products/grade-10"
+    },
+    {
+      "name": "Grandpa Joe's Gas",
+      "maternal": "Creme de la Chem",
+      "paternal": "Mango Runtz",
+      "heritage": "Creme de la Chem x Mango Runtz",
+      "source": "https://eu.mephistogenetics.com/products/grandpa-joes-gas"
+    },
+    {
+      "name": "Grape Crinkle",
+      "maternal": "Canadian Crinkle [clone only] × Supernatural [Exotic Genetix]",
+      "paternal": "Ripley's OG",
+      "heritage": "(Canadian Crinkle [clone only] x Supernatural [Exotic Genetix]) x Ripley's OG",
+      "source": "https://eu.mephistogenetics.com/products/grape-crinkle"
+    },
+    {
+      "name": "Grape Walker Kush",
+      "maternal": "Grape Crinkle",
+      "paternal": "Skywalker",
+      "heritage": "Grape Crinkle x Skywalker",
+      "source": "https://eu.mephistogenetics.com/products/grape-walker-kush"
+    },
+    {
+      "name": "Grape White Ape",
+      "maternal": "4 Assed Monkey",
+      "paternal": "Walter White Bx1",
+      "heritage": "4 Assed Monkey x Walter White Bx1",
+      "source": "https://eu.mephistogenetics.com/products/grape-white-ape"
+    },
+    {
+      "name": "Grapey Walter BX1",
+      "maternal": "Grape Crinkle",
+      "paternal": "Walter White Bx1",
+      "heritage": "Grape Crinkle x Walter White Bx1",
+      "source": "https://mephistogenetics.com/products/grapey-walter-bx1"
+    },
+    {
+      "name": "Grizzly Crinkle",
+      "maternal": "Sour Crinkle",
+      "paternal": "3 Bears OG",
+      "heritage": "Sour Crinkle x 3 Bears OG",
+      "source": "https://eu.mephistogenetics.com/products/grizzly-crinkle"
+    },
+    {
+      "name": "Gus Scout Cookies",
+      "maternal": "Forum Stomper",
+      "paternal": "Walter White Bx1",
+      "heritage": "Forum Stomper x Walter White Bx1",
+      "source": "https://eu.mephistogenetics.com/products/gus-scout-cookies"
+    },
+    {
+      "name": "Hazed and Confused",
+      "maternal": "Old School Mango Haze",
+      "paternal": "Fugue State",
+      "heritage": "Old School Mango Haze x Fugue State",
+      "source": "https://eu.mephistogenetics.com/products/hazed-and-confused"
+    },
+    {
+      "name": "Heisenberg Special",
+      "maternal": "Walter White",
+      "paternal": "24 Carat",
+      "heritage": "Walter White x 24 Carat",
+      "source": "https://eu.mephistogenetics.com/products/heisenberg-special"
+    },
+    {
+      "name": "Henderson's Haze",
+      "maternal": "Old School Mango Haze",
+      "paternal": "Samsquanch OG",
+      "heritage": "Old School Mango Haze x Samsquanch OG",
+      "source": "https://eu.mephistogenetics.com/products/hendersons-haze"
+    },
+    {
+      "name": "High School Yummies",
+      "maternal": "Iced 'n' Baked",
+      "paternal": "Schoolyard Crush",
+      "heritage": "Iced 'n' Baked x Schoolyard Crush",
+      "source": "https://uk.mephistogenetics.com/products/high-school-yummies"
+    },
+    {
+      "name": "Highbearnation",
+      "maternal": "Do-si-delirium",
+      "paternal": "Beary Berry Punch",
+      "heritage": "Do-si-delirium x Beary Berry Punch",
+      "source": "https://eu.mephistogenetics.com/products/highbearnation"
+    },
+    {
+      "name": "Higher Education",
+      "maternal": "Sugar High",
+      "paternal": "Schoolyard Crush",
+      "heritage": "Sugar High (Sour Crack x Iced 'n' Baked) x Schoolyard Crush",
+      "source": "https://eu.mephistogenetics.com/products/higher-education"
+    },
+    {
+      "name": "Hitchcock Haze",
+      "maternal": "HubbaBubbaHaze",
+      "paternal": "Ravenberry",
+      "heritage": "HubbaBubbaHaze x Ravenberry",
+      "source": "https://eu.mephistogenetics.com/products/hitchcock-haze"
+    },
+    {
+      "name": "HubbleBubbleHaze",
+      "maternal": "G13/haze",
+      "paternal": "Hubblebubblesmelloscope",
+      "heritage": "G13/haze [Mr. Nice Seeds] x Hubblebubblesmelloscope F5",
+      "source": "https://uk.mephistogenetics.com/products/hubblebubblehaze"
+    },
+    {
+      "name": "Hubblebubblesmelloscope",
+      "maternal": "Serious Seeds 90's Bubblegum cut",
+      "paternal": "Breeding Auto WC1",
+      "heritage": "Serious Seeds 90's Bubblegum cut x Breeding Auto WC1",
+      "source": "https://uk.mephistogenetics.com/products/hubblebubblesmelloscope"
+    },
+    {
+      "name": "I-Scream Cake",
+      "maternal": "Fantasmo Express",
+      "paternal": "Iced 'n' Baked",
+      "heritage": "Fantasmo Express x Iced 'n' Baked",
+      "source": "https://eu.mephistogenetics.com/products/i-scream-cake"
+    },
+    {
+      "name": "Ice Cream Social",
+      "maternal": "Sundae Thumper",
+      "paternal": "Schoolyard Crush",
+      "heritage": "Sundae Thumper x Schoolyard Crush",
+      "source": "https://eu.mephistogenetics.com/products/ice-cream-social"
+    },
+    {
+      "name": "Iced 'n' Baked",
+      "maternal": "Mephisto's Wedding",
+      "paternal": "Gelato #41",
+      "heritage": "Mephisto’s Wedding x Gelato #41 (Sunset Sherbert x Thin Mint GSC)",
+      "source": "https://eu.mephistogenetics.com/products/iced-n-baked"
+    },
+    {
+      "name": "Iced 'n' Hazed",
+      "maternal": "Old School Mango Haze",
+      "paternal": "Iced 'n' Baked",
+      "heritage": "Old School Mango Haze x Iced 'n' Baked",
+      "source": "https://eu.mephistogenetics.com/products/iced-n-hazed"
+    },
+    {
+      "name": "Icenberg",
+      "maternal": "Sundae Thumper",
+      "paternal": "Walter White Bx1",
+      "heritage": "Sundae Thumper x Walter White Bx1",
+      "source": "https://eu.mephistogenetics.com/products/icenberg"
+    },
+    {
+      "name": "Ice³",
+      "maternal": "Gelauto N°33",
+      "paternal": "Sundae Best",
+      "heritage": "Sundae Best (Sundae Thumper x Iced ‘n’ Baked x Gelato #33",
+      "source": "https://eu.mephistogenetics.com/products/ice"
+    },
+    {
+      "name": "Indigo Haze",
+      "maternal": "Pigletta's Purple Haze",
+      "paternal": "Old School Blues",
+      "heritage": "Pigletta's Purple Haze x Old School Blues",
+      "source": "https://eu.mephistogenetics.com/products/indigo-haze"
+    },
+    {
+      "name": "Jacob's Remedy",
+      "maternal": "Canna-Cheese 1:1",
+      "paternal": "Sour Crack",
+      "heritage": "Canna-Cheese 1:1 x Sour Crack",
+      "source": "https://eu.mephistogenetics.com/products/jacobs-remedy"
+    },
+    {
+      "name": "Jammy Trotters",
+      "maternal": "Pigletta's Purple Haze",
+      "paternal": "Jammy Dodgers",
+      "heritage": "Pigletta's Purple Haze x Jammy Dodgers",
+      "source": "https://eu.mephistogenetics.com/products/jammy-trotters"
+    },
+    {
+      "name": "Jedi Mind Juice",
+      "maternal": "Canna-Cheese 1:1",
+      "paternal": "Grape Walker Kush",
+      "heritage": "Canna-Cheese 1:1 x Grape Walker Kush",
+      "source": "https://eu.mephistogenetics.com/products/jedi-mind-juice"
+    },
+    {
+      "name": "Jelly O'z",
+      "maternal": "Dodgy Jammers",
+      "paternal": "MephistO'z",
+      "heritage": "Dodgy Jammers x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/jelly-donutoz"
+    },
+    {
+      "name": "Jolly Jay",
+      "maternal": "Grappa",
+      "paternal": "Ravenberry",
+      "heritage": "Grappa x Ravenberry",
+      "source": "https://eu.mephistogenetics.com/products/jolly-jay"
+    },
+    {
+      "name": "Jungle Gym",
+      "maternal": "Girl Scout Monkeys",
+      "paternal": "Schoolyard Crush",
+      "heritage": "Girl Scout Monkeys (4 Assed Monkey x Forum Stomper) x Schoolyard Crush",
+      "source": "https://eu.mephistogenetics.com/products/jungle-gym"
+    },
+    {
+      "name": "Jungle Juice",
+      "maternal": "4 Assed Monkey",
+      "paternal": "Beary Berry Punch",
+      "heritage": "4 Assed Monkey x Beary Berry Punch",
+      "source": "https://eu.mephistogenetics.com/products/jungle-juice"
+    },
+    {
+      "name": "Juniper Jelato",
+      "maternal": "Apollo Haze",
+      "paternal": "Gelauto N°33",
+      "heritage": "Apollo Haze x Gelauto #33",
+      "source": "https://eu.mephistogenetics.com/products/juniper-jelato"
+    },
+    {
+      "name": "Kandy Bowl",
+      "maternal": "Beary Berry Punch",
+      "paternal": "Mango Runtz",
+      "heritage": "Beary Berry Punch x Mango Runtz",
+      "source": "https://mephistogenetics.com/products/kandy-bowl"
+    },
+    {
+      "name": "Ki Lime Pie",
+      "maternal": "Iced 'n' Baked",
+      "paternal": "Kiwi Lime 1",
+      "heritage": "Iced 'n' Baked × Kiwi Lime 1",
+      "source": "https://eu.mephistogenetics.com/products/ki-lime-pie"
+    },
+    {
+      "name": "Kiwi Caipi",
+      "maternal": "Schoolyard Crush",
+      "paternal": "Kiwi Lime 1",
+      "heritage": "School Yard Crush × Kiwi Lime 1",
+      "source": "https://eu.mephistogenetics.com/products/kiwi-caipi"
+    },
+    {
+      "name": "Kiwi Lime 1",
+      "maternal": "Lime One",
+      "paternal": "El Chemi Kiwi F4",
+      "heritage": "Lime One (clone only) x El Chemi Kiwi F4 (Sour Stomper x Creme de la Chem)",
+      "source": "https://eu.mephistogenetics.com/products/kiwi-lime-1"
+    },
+    {
+      "name": "Knickerbocker Glory",
+      "maternal": "Jammy Dodgers",
+      "paternal": "Sundae Thumper",
+      "heritage": "Jammy Dodgers x Sundae Thumper",
+      "source": "https://eu.mephistogenetics.com/products/knickerbocker-glory"
+    },
+    {
+      "name": "L1mewire",
+      "maternal": "MephistO'z",
+      "paternal": "Kiwi Lime 1",
+      "heritage": "MephistO’z × Kiwi Lime 1",
+      "source": "https://eu.mephistogenetics.com/products/l1mewire"
+    },
+    {
+      "name": "Lemon O'z",
+      "maternal": "Skylar White",
+      "paternal": "MephistO'z",
+      "heritage": "Skylar White x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/lemonoz"
+    },
+    {
+      "name": "Lime 182",
+      "maternal": "505 Headbanger",
+      "paternal": "Kiwi Lime 1",
+      "heritage": "505 Headbanger × Kiwi Lime 1",
+      "source": "https://eu.mephistogenetics.com/products/lime-182"
+    },
+    {
+      "name": "Lime O'z",
+      "maternal": "El Chemi Kiwi",
+      "paternal": "MephistO'z",
+      "heritage": "El Chemi Kiwi x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/limeadeoz"
+    },
+    {
+      "name": "Limewarp",
+      "maternal": "Do-si-delirium",
+      "paternal": "Kiwi Lime 1",
+      "heritage": "Do-Si-Delirium × Kiwi Lime 1",
+      "source": "https://eu.mephistogenetics.com/products/limewarp"
+    },
+    {
+      "name": "Livers Bx1",
+      "maternal": "Auto Livers",
+      "paternal": "Livers",
+      "heritage": "Auto Livers x Livers [Sheffield cut] (Auto Livers = Livers x Auto Blues) (Auto Blues = Sheffield Blues x Purple Indica Auto)",
+      "source": "https://ca.mephistogenetics.com/products/livers-bx1"
+    },
+    {
+      "name": "Lord of the Runtz",
+      "maternal": "Mango Runtz",
+      "paternal": "Kiwi Lime 1",
+      "heritage": "Mango Runtz × Kiwi Lime 1",
+      "source": "https://eu.mephistogenetics.com/products/lord-of-the-runtz"
+    },
+    {
+      "name": "Love Drunk",
+      "maternal": "Do-si-delirium",
+      "paternal": "Schoolyard Crush",
+      "heritage": "Do-si-delirium x Schoolyard Crush",
+      "source": "https://eu.mephistogenetics.com/products/love-drunk"
+    },
+    {
+      "name": "Major Toke",
+      "maternal": "Old School Blues",
+      "paternal": "Apollo Haze",
+      "heritage": "Old School Blues x Apollo Haze",
+      "source": "https://eu.mephistogenetics.com/products/major-toke"
+    },
+    {
+      "name": "ManBearAlienCheese",
+      "maternal": "Canna-Cheese 1:1",
+      "paternal": "ManBearAlienPig",
+      "heritage": "Canna-Cheese 1:1 x ManBearAlienPig",
+      "source": "https://uk.mephistogenetics.com/products/manbearaliencheese"
+    },
+    {
+      "name": "ManBearAlienPig",
+      "maternal": "3 Bears OG",
+      "paternal": "Ripley's OG",
+      "heritage": "3 Bears OG x Ripley's OG",
+      "source": "https://eu.mephistogenetics.com/products/manbearalienpig"
+    },
+    {
+      "name": "Mang O'z",
+      "maternal": "Mango Smile",
+      "paternal": "MephistO'z",
+      "heritage": "Mango Smile x MephistO'z",
+      "source": "https://uk.mephistogenetics.com/products/mangoz"
+    },
+    {
+      "name": "Mango Macaw",
+      "maternal": "Ravenberry",
+      "paternal": "Mango Smile",
+      "heritage": "Ravenberry x Mango Smile (parents and roles described in breeder prose)",
+      "source": "https://mephistogenetics.com/products/gift-mango-macaw-gift"
+    },
+    {
+      "name": "Mango Matrimony",
+      "maternal": "Mephisto's Wedding",
+      "paternal": "Mango Runtz",
+      "heritage": "Mephisto's Wedding x Mango Runtz",
+      "source": "https://eu.mephistogenetics.com/products/mango-matrimony"
+    },
+    {
+      "name": "Mango Runtz",
+      "maternal": "Creme de la Chem × Mango Smile",
+      "paternal": "White Runtz",
+      "heritage": "(Creme de la Chem x Mango Smile) x White Runtz",
+      "source": "https://eu.mephistogenetics.com/products/mango-runtz"
+    },
+    {
+      "name": "Mango Smile",
+      "maternal": "Mango Haze",
+      "paternal": "Toof Decay",
+      "heritage": "Mango Haze [Mr. Nice Seeds] x Toof Decay F5",
+      "source": "https://eu.mephistogenetics.com/products/mango-smile"
+    },
+    {
+      "name": "Mango Sorbet",
+      "maternal": "Mango Smile",
+      "paternal": "Iced 'n' Baked",
+      "heritage": "Mango Smile x Iced 'n' Baked",
+      "source": "https://eu.mephistogenetics.com/products/mango-sorbet"
+    },
+    {
+      "name": "Mango Sunset",
+      "maternal": "Old School Mango Haze",
+      "paternal": "Super Orange Haze",
+      "heritage": "Old School Mango Haze x Super Orange Haze",
+      "source": "https://eu.mephistogenetics.com/products/mango-sunset"
+    },
+    {
+      "name": "Mangosido",
+      "maternal": "Do-si-delirium",
+      "paternal": "Old School Mango Haze",
+      "heritage": "Do-si-delirium x Old School Mango Haze",
+      "source": "https://eu.mephistogenetics.com/products/mangosido"
+    },
+    {
+      "name": "Mashed Manzana",
+      "maternal": "Sundae Thumper",
+      "paternal": "Appletizer",
+      "heritage": "Sundae Thumper x Appletizer",
+      "source": "https://mephistogenetics.com/products/mashed-manzana"
+    },
+    {
+      "name": "Medi-Mango",
+      "maternal": "Old School Mango Haze",
+      "paternal": "Canna-Cheese (all CBD)",
+      "heritage": "Old School Mango Haze x Canna-Cheese (all CBD)",
+      "source": "https://eu.mephistogenetics.com/products/medi-mango"
+    },
+    {
+      "name": "Member O's",
+      "maternal": "Crinkle Crunch",
+      "paternal": "Do-si-delirium",
+      "heritage": "Crinkle Crunch x Do-si-delirium",
+      "source": "https://eu.mephistogenetics.com/products/member-os"
+    },
+    {
+      "name": "Mephisto's Grape Crush",
+      "maternal": "Grape Crinkle",
+      "paternal": "Sundae Thumper",
+      "heritage": "Grape Crinkle x Sundae Thumper",
+      "source": "https://eu.mephistogenetics.com/products/mephistos-grape-crush"
+    },
+    {
+      "name": "Mephisto's Wedding",
+      "maternal": "Wedding Cake [Seed Junky Genetics] × Double Grape",
+      "paternal": "Creme de la Chem",
+      "heritage": "(Wedding Cake [Seed Junky Genetics] x Double Grape) x Creme de la Chem",
+      "source": "https://ca.mephistogenetics.com/products/mephistos-wedding"
+    },
+    {
+      "name": "Midnight Purple Express",
+      "maternal": "Pigletta's Purple Haze",
+      "paternal": "Fantasmo Express",
+      "heritage": "Pigletta's Purple Haze x Fantasmo Express",
+      "source": "https://eu.mephistogenetics.com/products/midnight-purple-express"
+    },
+    {
+      "name": "Mojito de Mango",
+      "maternal": "Old School Mango Haze",
+      "paternal": "Kiwi Lime 1",
+      "heritage": "Old School Mango Haze × Kiwi Lime 1",
+      "source": "https://eu.mephistogenetics.com/products/mojito-de-mango"
+    },
+    {
+      "name": "Monkey Memento",
+      "maternal": "4 Assed Monkey",
+      "paternal": "Do-si-delirium",
+      "heritage": "4 Assed Monkey x Do-si-delirium",
+      "source": "https://eu.mephistogenetics.com/products/monkey-memento"
+    },
+    {
+      "name": "Moon Fondue",
+      "maternal": "Apollo Haze",
+      "paternal": "Canna-Cheese (all CBD)",
+      "heritage": "Apollo Haze x Canna-Cheese (all CBD)",
+      "source": "https://eu.mephistogenetics.com/products/moon-fondue"
+    },
+    {
+      "name": "Moon O'z",
+      "maternal": "Ripley's OG",
+      "paternal": "MephistO'z",
+      "heritage": "Ripley's OG x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/moonoz"
+    },
+    {
+      "name": "Ne-O'z",
+      "maternal": "Strawberry Nuggets",
+      "paternal": "MephistO'z",
+      "heritage": "Strawberry Nuggets x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/neapolitanoz"
+    },
+    {
+      "name": "Neon Nuggets",
+      "maternal": "Strawberry Nuggets",
+      "paternal": "Kiwi Lime 1",
+      "heritage": "Strawberry Nuggets × Kiwi Lime 1",
+      "source": "https://eu.mephistogenetics.com/products/neon-nuggets"
+    },
+    {
+      "name": "Northern Cheese Haze",
+      "maternal": "(Exodus Cheese x Northern Lights #5/Haze F2)",
+      "paternal": "Fantasmo Express",
+      "heritage": "(Exodus Cheese x Northern Lights #5/Haze F2) [clone only] x Fantasmo Express F4",
+      "source": "https://eu.mephistogenetics.com/products/northern-cheese-haze"
+    },
+    {
+      "name": "Nueralyzer Nuggs",
+      "maternal": "Alien vs Triangle × Strawberry Nuggets",
+      "paternal": "Do-si-delirium",
+      "heritage": "(Alien vs Triangle x Strawberry Nuggets) x Do-si-delirium",
+      "source": "https://eu.mephistogenetics.com/products/nueralyzer-nuggs"
+    },
+    {
+      "name": "Obi Wonkanobi",
+      "maternal": "Skywalker",
+      "paternal": "Mango Runtz",
+      "heritage": "Skywalker x Mango Runtz",
+      "source": "https://eu.mephistogenetics.com/products/obi-wonkanobi"
+    },
+    {
+      "name": "Octane 45",
+      "maternal": "Orange Diesel",
+      "paternal": "Sundae Thumper",
+      "heritage": "Orange Diesel x Sundae Thumper",
+      "source": "https://eu.mephistogenetics.com/products/octane-45"
+    },
+    {
+      "name": "Oinkstranaut",
+      "maternal": "Ripley's OG",
+      "paternal": "Apollo Haze",
+      "heritage": "Ripley's OG x Apollo Haze",
+      "source": "https://eu.mephistogenetics.com/products/oinkstranaut"
+    },
+    {
+      "name": "Ol' Dirty Bearstard",
+      "maternal": "Old School Mango Haze",
+      "paternal": "3 Bears OG",
+      "heritage": "Old School Mango Haze x 3 Bears OG",
+      "source": "https://eu.mephistogenetics.com/products/ol-dirty-bearstard"
+    },
+    {
+      "name": "Old School Blues",
+      "maternal": "Old School Haze",
+      "paternal": "Livers Bx1",
+      "heritage": "Old School Haze [Super Sativa Seed Club ‘85 clone] x Livers BX1",
+      "source": "https://eu.mephistogenetics.com/products/old-school-blues"
+    },
+    {
+      "name": "Old School Mango Haze",
+      "maternal": "Old School Haze",
+      "paternal": "Mango Smile",
+      "heritage": "Old School Haze [Super Sativa Seed Club ‘85 clone] x Mango Smile",
+      "source": "https://eu.mephistogenetics.com/products/old-school-mango-haze"
+    },
+    {
+      "name": "Old School Orchard",
+      "maternal": "Old School Mango Haze",
+      "paternal": "Appletizer",
+      "heritage": "Old School Mango Haze x Appletizer",
+      "source": "https://eu.mephistogenetics.com/products/old-school-orchard"
+    },
+    {
+      "name": "Old School Purple Haze",
+      "maternal": "Pigletta's Purple Haze",
+      "paternal": "Old School Mango Haze",
+      "heritage": "Pigletta's Purple Haze x Old School Mango Haze",
+      "source": "https://eu.mephistogenetics.com/products/old-school-purple-haze"
+    },
+    {
+      "name": "Old School Strawberry Haze",
+      "maternal": "Old School Mango Haze",
+      "paternal": "Strawberry Nuggets",
+      "heritage": "Old School Mango Haze x Strawberry Nuggets",
+      "source": "https://eu.mephistogenetics.com/products/old-school-strawberry-haze"
+    },
+    {
+      "name": "On the Rocks",
+      "maternal": "Iced 'n' Baked",
+      "paternal": "Beary Berry Punch",
+      "heritage": "Iced 'n' Baked x Beary Berry Punch",
+      "source": "https://eu.mephistogenetics.com/products/on-the-rocks"
+    },
+    {
+      "name": "One Night Stan'd",
+      "maternal": "Mephisto's Wedding",
+      "paternal": "Schoolyard Crush",
+      "heritage": "Mephisto's Wedding x Schoolyard Crush",
+      "source": "https://eu.mephistogenetics.com/products/one-night-stand"
+    },
+    {
+      "name": "Oompa Loompa OG",
+      "maternal": "Samsquanch OG",
+      "paternal": "Mango Runtz",
+      "heritage": "Samsquanch OG x Mango Runtz",
+      "source": "https://eu.mephistogenetics.com/products/oompa-loompa-og"
+    },
+    {
+      "name": "Orange Biscuits",
+      "maternal": "Forum Stomper",
+      "paternal": "Orange Diesel",
+      "heritage": "Forum Stomper x Orange Diesel",
+      "source": "https://eu.mephistogenetics.com/products/orange-biscuits"
+    },
+    {
+      "name": "Orange Diesel",
+      "maternal": "Orange Diesel V3.0",
+      "paternal": "SODK",
+      "heritage": "Orange Diesel V3.0 [Lady Sativa Genetics] x S.O.D.K",
+      "source": "https://eu.mephistogenetics.com/products/orange-diesel"
+    },
+    {
+      "name": "Orange Julius",
+      "maternal": "SODK",
+      "paternal": "Sundae Thumper",
+      "heritage": "SODK x Sundae Thumper",
+      "source": "https://eu.mephistogenetics.com/products/orange-julius"
+    },
+    {
+      "name": "Orange O'z",
+      "maternal": "Super Orange Haze",
+      "paternal": "MephistO'z",
+      "heritage": "Super Orange Haze x MephistO'z",
+      "source": "https://eu.mephistogenetics.com/products/orangeoz"
+    },
+    {
+      "name": "Sunset Surfin'",
+      "maternal": "Gelato Cake",
+      "paternal": "Fleetwood Mmmac",
+      "heritage": "Gelato Cake x Fleetwood Mmmac",
+      "source": "https://seedfinder.eu/en/strain-info/sunset-surfin-nr039/sweet-funky-breeze-seeds"
+    }
+  ]
+}

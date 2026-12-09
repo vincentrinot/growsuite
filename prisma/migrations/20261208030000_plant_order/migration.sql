@@ -1,0 +1,2 @@
+ALTER TABLE "Workspace" ADD COLUMN "plantSort" TEXT NOT NULL DEFAULT 'stage';
+ALTER TABLE "Plant" ADD COLUMN "manualOrder" INTEGER;

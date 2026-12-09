@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=GrowSuite
+Comment=Open the GrowSuite cultivation notebook
+Exec=/home/vincent/growsuite/scripts/launch-desktop.sh
+Icon=/home/vincent/growsuite/assets/growsuite.svg
+Terminal=false
+Categories=Office;
+StartupNotify=true
